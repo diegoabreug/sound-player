@@ -1,16 +1,36 @@
-# sound_player
+# Sound Player (Xylophone)
 
-A new Flutter project.
+A xylophone-style Flutter app: tap a colored bar to play its note.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Colored keys that each play a different note
+- Audio playback with the `audioplayers` package
+- Bundled `.wav` note assets
 
-A few resources to get you started if this is your first Flutter project:
+## Tech stack
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- Flutter / Dart
+- audioplayers
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Getting started
+
+Requires the [Flutter SDK](https://docs.flutter.dev/get-started/install).
+
+```bash
+git clone https://github.com/diegoabreug/sound-player.git
+cd sound-player
+flutter pub get
+flutter run
+```
+
+## Project structure
+
+```
+lib/main.dart   # UI and audio playback
+assets/         # note1.wav … note5.wav
+```
+
+## Author
+
+**Diego Abreu** · [GitHub](https://github.com/diegoabreug)
